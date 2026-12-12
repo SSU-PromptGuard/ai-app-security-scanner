@@ -225,4 +225,4 @@ python -m unittest discover -s tests -p "test_layer_a_*.py" -v
 | --- | --- |
 | 동균 | 팀장, Layer A 엔진·정적 분석 |
 | 진아 | 샘플셋·라벨링·평가 |
-| 지현 | UI·통합·보고서 |
+| 지현 | Layer B 엔진·UI·통합·보고서 |
